@@ -1,0 +1,25 @@
+DrobsFacturaERP/
+
+├── android/
+├── windows/
+├── lib/
+│   ├── login/
+│   ├── dashboard/
+│   ├── ventas/
+│   ├── inventario/
+│   ├── clientes/
+│   ├── proveedores/
+│   ├── compras/
+│   ├── caja/
+│   ├── reportes/
+│   ├── proyectos_solares/
+│   ├── biblioteca_tecnica/
+│   ├── configuracion/
+│   └── base_datos/
+│
+├── assets/
+│   ├── logo/
+│   ├── iconos/
+│   └── imagenes/
+│
+└── database/
